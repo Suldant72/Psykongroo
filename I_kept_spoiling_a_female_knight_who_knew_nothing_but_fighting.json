@@ -1,8 +1,8 @@
 {
   "title": "I kept spoiling a female knight who knew nothing but fighting",
   "description": "The way a cold knight becomes affectionate is just too adorable!",
-  "artist": "",
-  "author": "",
+  "artist": "-",
+  "author": "-",
   "cover": "https://kokomangas.com/wp-content/uploads/2026/05/004-Nuevo-tamano-1.jpg",
   "chapters": {
     "11": {
@@ -180,6 +180,13 @@
       "last_updated": "1797878334",
       "groups": {
         "": "/proxy/api/imgchest/chapter/e4gdvvg3j4j"
+      }
+    },
+    "20": {
+      "title": "",
+      "last_updated": "1798312166",
+      "groups": {
+        "Psykongroo Translation": "/proxy/api/imgchest/chapter/ryd5lpvew4k"
       }
     }
   }
